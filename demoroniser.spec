@@ -23,7 +23,7 @@ the "smart quotes" Microsoft applications like to use.
 %prep
 rm -rf %{buildroot}
 %setup -q -c -n %{name}-%{version}
-%patch0
+%patch 0
 
 %install
 mkdir -p %{buildroot}%{_bindir}
